@@ -1,0 +1,4 @@
+tools/auto
+node_modules
+.next
+out
